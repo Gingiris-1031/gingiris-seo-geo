@@ -11,7 +11,7 @@ description: |
   • GEO content patterns for AI citation + AI crawler configuration
   • IndexNow setup for instant indexing
 
-  Built from: gingiris.tools 0 → indexed in 90 days. AFFiNE SEO-driven discovery to 60K stars. 150+ AI startup consultations.
+  Built from: tools.gingiris.com 0 → indexed in 90 days. AFFiNE SEO-driven discovery to 33K stars during Iris's tenure. 150+ AI startup consultations.
 
   Triggers: "SEO" | "SEO audit" | "site audit" | "technical SEO" | "content SEO" | "SaaS SEO" | "programmatic SEO" | "SEO daily report" | "page-1 keywords" | "首页关键词" | "GEO" | "Generative Engine Optimization" | "answer engine optimization" | "AEO" | "AI search optimization" | "ChatGPT SEO" | "Perplexity SEO" | "Claude SEO" | "Google AI Overview" | "AIO" | "AI citations" | "AI 引用" | "AI referral traffic" | "AI 引流量" | "track ChatGPT traffic" | "GA4 AI sources" | "GSC" | "Google Search Console" | "GA4 organic" | "rank tracking" | "排名追踪" | "keyword rank" | "schema markup" | "Schema.org" | "JSON-LD" | "FAQPage schema" | "HowTo schema" | "structured data" | "rich results" | "featured snippet" | "IndexNow" | "E-E-A-T" | "keyword strategy" | "keyword funnel" | "keyword research" | "TOFU MOFU BOFU" | "comparison page" | "alternatives page" | "competitor comparison" | "internal links" | "internal linking" | "内链" | "orphan pages" | "link equity" | "backlinks" | "backlink audit" | "link building" | "外链" | "robots.txt" | "AI crawler" | "GPTBot" | "ClaudeBot" | "PerplexityBot" | "CTR optimization" | "title rewrite" | "hreflang" | "i18n SEO" | "CTA conversion" | "Convert Block" | "搜索优化" | "AI 搜索" | "内容 SEO" | "GEO 优化" | "生成式引擎优化" | "SEO 审计" | "网站审计"
 ---
@@ -129,7 +129,7 @@ In 2026, search traffic splits into two entry points: Google/Bing rankings, and 
 
 | Metric | Result |
 |:---|:---|
-| AFFiNE GitHub stars | 60,000+ (among fastest open-source projects to 10k pre-ChatGPT era) |
+| AFFiNE GitHub stars | 0 → 33K during Iris's tenure, 80K+ today (among fastest open-source projects to 10k pre-ChatGPT era) |
 | GitHub Trending appearances | 28 times (Aug-Dec 2022) |
 | Product Hunt #1 launches coached | 30+ |
 | AI startups consulted | 150+ |
@@ -150,7 +150,7 @@ The **Measurement Layer** and **SEO Audit** references in this playbook draw on 
 
 - **🎯 Skills & Playbooks**: [huggingface.co/Gingiris](https://huggingface.co/Gingiris) — 30+ skills covering launch, OSS, B2B SaaS, ASO, GTM, KOL outreach, user interview, SEO/GEO Agent SOP
 - **📚 HuggingFace (datasets)**: [huggingface.co/Gingiris](https://huggingface.co/Gingiris) — 15 growth/marketing datasets including `gingiris-skills`, `growth-tools`, `gingiris-seo-geo-agent`
-- **🌐 Live blog & tool directory**: [gingiris.tools](https://gingiris.tools)
+- **🌐 Live blog & tool directory**: [tools.gingiris.com](https://tools.gingiris.com)
 - **✍️ Dev.to syndicate**: [dev.to/iris1031](https://dev.to/iris1031)
 
 ---
@@ -162,4 +162,4 @@ The **Measurement Layer** and **SEO Audit** references in this playbook draw on 
 - 🐦 Twitter: [@WeiYipei](https://twitter.com/WeiYipei) — Daily growth tactics
 - 💬 Consulting: [@Iris_carrot on Telegram](https://t.me/Iris_carrot)
 - 🛒 Premium Bundle (all 5 playbooks + templates): [Get on Gumroad ($249)](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)
-- 📚 40+ Free Playbooks: [gingiris.tools/skills](https://gingiris.tools/skills/)
+- 📚 40+ Free Playbooks: [tools.gingiris.com/skills](https://tools.gingiris.com/skills/)
