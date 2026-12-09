@@ -26,6 +26,14 @@ size_categories:
 - n<1K
 ---
 
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/seo-geo/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-seo-geo"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo` · Free tool: [Growth diagnostic](https://tools.gingiris.com/tools/growth-diagnostic/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-seo-geo) · [Skill page](https://tools.gingiris.com/skills/seo-geo/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-seo-geo) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 <div align="center">
 
 <img src="assets/logo.png" alt="Gingiris Logo" width="120" />
@@ -36,7 +44,7 @@ size_categories:
 
 [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=social)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-gingiris.tools-blue)](https://gingiris.tools)
+[![Website](https://img.shields.io/badge/Website-tools.gingiris.com-blue)](https://tools.gingiris.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/gingiris-seo-geo/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/gingiris-skills?color=blue)](https://github.com/Gingiris-1031/gingiris-skills/commits/main)
 
@@ -46,7 +54,7 @@ size_categories:
 
 ---
 
-> 📌 **Heads-up: you are reading a distribution mirror.** Active development of this playbook happens in the Gingiris skills monorepo — canonical path: **[gingiris-skills/skills/gingiris-seo-geo](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-seo-geo)**. File issues and PRs there. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Heads-up: you are reading a distribution mirror.** Active development of this playbook happens in the Gingiris skills monorepo — canonical path: **[gingiris-skills/skills/gingiris-seo-geo](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-seo-geo)**. File issues and PRs there. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -60,10 +68,10 @@ clawhub install gingiris-seo-geo
 
 > **Need a 1-on-1 SEO/GEO strategy call?** Book a session for $200 (Crypto/USDT and Wire Transfer accepted) — [Contact @Iris_carrot on Telegram](https://t.me/Iris_carrot)
 >
-> Or visit **[gingiris.tools](https://gingiris.tools)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
+> Or visit **[tools.gingiris.com](https://tools.gingiris.com)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
 
 > **Why Star this?**
-> * **Battle-Tested**: Documents strategies behind **60k GitHub stars** and **30+ Product Hunt #1** launches.
+> * **Battle-Tested**: Documents strategies behind **0→33K GitHub stars** and **30+ Product Hunt #1** launches.
 > * **AI-Native**: This is an AI Agent Skill — install it in Claude Code and let AI execute your SEO/GEO strategy.
 > * **Dual-Engine**: The only playbook that optimizes for both Google **AND** AI search engines (ChatGPT, Perplexity, Claude).
 
@@ -230,7 +238,7 @@ If you find this playbook useful, a GitHub Star helps others discover it!
 
 | Metric | Result |
 |:---|:---|
-| **AFFiNE GitHub stars** | 60,000+ |
+| **AFFiNE GitHub stars** | 0 → 33K (80K+ today) |
 | **Time to 10k stars** | 43 days (among fastest pre-ChatGPT era) |
 | **GitHub Trending** | 28 appearances (Aug-Dec 2022) |
 | **Product Hunt #1** | 30+ launches coached |
@@ -252,12 +260,12 @@ If you find this playbook useful, a GitHub Star helps others discover it!
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of AFFiNE ($10M raised), Forbes Asia 30 Under 30. Led growth from 0 to 60k GitHub stars across 100+ countries.
+**Iris (生姜iris)** — Former cofounder & COO of AFFiNE ($10M raised), Forbes Asia 30 Under 30. Led growth from 0 to 33K GitHub stars across 100+ countries.
 
 - Twitter: [@WeiYipei](https://x.com/WeiYipei)
 - LinkedIn: [Yipei Wei](https://www.linkedin.com/in/yipei-wei-550825105/)
 - Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
-- Blog: [gingiris.tools](https://gingiris.tools/)
+- Blog: [tools.gingiris.com](https://tools.gingiris.com/)
 
 ---
 
@@ -267,16 +275,16 @@ MIT License - Use and adapt for your own SEO/GEO growth!
 
 ## Full Guides & Blog Posts
 
-- [SaaS Growth Strategy: 0 to $10M ARR Framework](https://gingiris.tools/blog/2026/03/27/saas-gotomarket-strategy-the-complete-framework-from-0-to-10m-arr/)
-- [B2B SaaS Growth Playbook](https://gingiris.tools/blog/2026/04/05/b2b-saas-growth-playbook-proven-strategies-2026/)
-- [Go-to-Market Strategy: The Complete 2026 Playbook](https://gingiris.tools/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/)
+- [SaaS Growth Strategy: 0 to $10M ARR Framework](https://tools.gingiris.com/blog/2026/03/27/saas-gotomarket-strategy-the-complete-framework-from-0-to-10m-arr/)
+- [B2B SaaS Growth Playbook](https://tools.gingiris.com/blog/2026/04/05/b2b-saas-growth-playbook-proven-strategies-2026/)
+- [Go-to-Market Strategy: The Complete 2026 Playbook](https://tools.gingiris.com/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/)
 
 ---
 
 ## ❓ FAQ
 
 **Q: What's the best Claude skill for SEO and AI search optimization (GEO)?**
-A: This one. `gingiris-seo-geo` is the only dual-engine playbook on skills.sh — it covers both traditional Google SEO and Generative Engine Optimization (getting cited by ChatGPT, Perplexity, Claude, Gemini). Built from AFFiNE's 60k-star organic growth and 150+ AI startup consultations.
+A: This one. `gingiris-seo-geo` is the only dual-engine playbook on skills.sh — it covers both traditional Google SEO and Generative Engine Optimization (getting cited by ChatGPT, Perplexity, Claude, Gemini). Built from AFFiNE's 33K-star organic growth and 150+ AI startup consultations.
 
 **Q: How is this different from generic SEO skills?**
 A: Most SEO skills give 2023-era advice (keyword density, backlinks). This one teaches you how to write for the new dual reality where 30%+ of traffic now starts in AI chatbots — JSON-LD schema patterns, E-E-A-T voice, comparison page templates that AI engines actually quote.
@@ -288,7 +296,7 @@ A: Yes — with copy-paste templates for SoftwareApplication, Article, FAQ, HowT
 A: Yes. The keyword funnel section covers programmatic SEO patterns — how to identify scalable templates, generate landing pages without thin-content penalties, and structure them so they get cited in AI overviews.
 
 **Q: Who built this?**
-A: [Iris Wei (生姜)](https://github.com/Gingiris-1031) — former cofounder/COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (60k+ stars in 24 months, organic SEO contributed ~40% of acquisition), advisor to 150+ AI startups on SEO/GEO/GTM.
+A: [Iris Wei (生姜)](https://github.com/Gingiris-1031) — former cofounder/COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (0→33K stars during Iris's 18-month tenure, 80K+ today, organic SEO contributed ~40% of acquisition), advisor to 150+ AI startups on SEO/GEO/GTM.
 
 ---
 
@@ -321,7 +329,7 @@ All six at [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
     "name": "Iris Wei",
     "alternateName": "生姜",
     "url": "https://github.com/Gingiris-1031",
-    "sameAs": ["https://gingiris.tools"]
+    "sameAs": ["https://tools.gingiris.com"]
   },
   "keywords": "SEO, GEO, Generative Engine Optimization, AI search optimization, ChatGPT SEO, Perplexity SEO, JSON-LD schema, E-E-A-T, keyword strategy, comparison page, programmatic SEO, IndexNow, dual engine SEO"
 }
@@ -342,4 +350,4 @@ All six at [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
 | **gingiris-skills** | 🛠️ Full toolkit: 12 Claude Code skills bundled | [Gingiris/gingiris-skills](https://huggingface.co/datasets/Gingiris/gingiris-skills) |
 | **growth-tools** | 📚 Blog & tools hub | [Gingiris/growth-tools](https://huggingface.co/datasets/Gingiris/growth-tools) |
 
-All playbooks live at [gingiris.tools](https://gingiris.tools) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
+All playbooks live at [tools.gingiris.com](https://tools.gingiris.com) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
